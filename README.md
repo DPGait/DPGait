@@ -9,18 +9,15 @@
 
 
 <p align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-    <img src="assets/introduction.png" alt="Motivation of DPGait approach" height="250em" />
-    <img src="assets/visualize.png" alt="Visualization of dense points" height="250em" />
-    <center style="margin-top: -1em;">
-        <span><b>Left:</b> Motivation of DPGait approach.</span>&nbsp;&nbsp;&nbsp;&nbsp;
-        <span><b>Right:</b> Visualization of dense points.</span>
-    </center>
+    <img src="assets/introduction.png" alt="Motivation of DPGait approach" height="370em" />
+    <img src="assets/visualize.png" alt="Visualization of dense points" height="370em" /><br>
+    <cnter><b>Left:</b> Motivation of DPGait approach.&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</cnter>
+    <cnter><b>Right:</b> Visualization of dense points.</cnter>
 </p>
 
-## ℹ️ Introduction
+## 📢 Introduction
 
 <p style="margin-top: 0;">
-  <img src="assets/mm.png" alt="ACM MM logo" width="140px" style="float: left; margin: 0 6px -4px 0;" />
   This is the offical implementation of our paper represented on <a href="https://acmmm2025.org/">ACM MM 2025</a>: We propose DPGait, a dense pose-based method to solve the limitations of sparse keypoints. On the upstream, we extend estimation model to output human dense points. On the downstream, we design a divide-and-conquer modeling architecture. Our method achieves SOTA performance across three datasets, demonstrating the effectiveness of method in complex scenarios.
 </p>
 
@@ -38,15 +35,13 @@
 </h4>
 
 <h4 align="center">
-  <a href="https://dpgait.github.io/", target="_blank">[🌐Website]</a> /
-  <a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3755685", target="_blank">[📜Paper]</a> /
-  <a href="", target="_blank">[🤗Model]</a> 
+    <a href="https://dpgait.github.io/", target="_blank">[🌐Website]</a> /
+    <a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3755685", target="_blank">[📜Paper]</a> /
+    <a href="https://dpgait.github.io/static/videos/DPGait.mp4", target="_blank">[🎬Video]</a> /
+    <a href="", target="_blank">[🤗Model]</a> 
 </h4>
-
-<center><iframe src="static/videos/DPGait.mp4" allow="encrypted-media" allowfullscreen
-    style="border: 1px solid black; border-radius: 1px; "></iframe></center>
 
 ## ✅ TODO List
 
-- [] Code Release
-- [] Model Release
+- [ ] Code Release
+- [ ] Model Release

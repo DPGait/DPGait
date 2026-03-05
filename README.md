@@ -25,15 +25,18 @@
 </p>
 
 <h3 align="center">Beyond Sparse Keypoints: Dense Pose Modeling for Robust Gait Recognition</h3>
-
-<h4 align="center" style="text-decoration: none;">
-  <a href="https://pengpenglang.github.io/", target="_blank"><b>Wenpeng Lang</b></a><sup>1</sup>
-  ,
-  <a href="https://housaihui.cn/", target="_blank"><b>Saihui Hou</b></a><sup>1</sup>
-  ,
-  <a href="https://ai.bnu.edu.cn/xygk/szdw/zgj/bfed57e2f8fc4de2a6b370063517f801.htm", target="_blank"><b>Yongzhen Huang</b></a><sup>1,2 ✉</sup>
-
+<h4 align="center">
+    <a href="https://pengpenglang.github.io/", target="_blank"><b>Wenpeng Lang</b></a><sup>1</sup>
+    ,
+    <a href="https://housaihui.cn/", target="_blank"><b>Saihui Hou</b></a><sup>1</sup>
+    ,
+    <a href="https://ai.bnu.edu.cn/xygk/szdw/zgj/bfed57e2f8fc4de2a6b370063517f801.htm", target="_blank"><b>Yongzhen Huang</b></a><sup>1,2 ✉</sup>
+    <div style="margin-top: 0.5em;">
+        <span class="author-block"><sup>1</sup>Beijing Normal University</span>
+        <span class="author-block"><sup>2</sup>WATRIX.AI</span>
+    </div>
 </h4>
+
 <h4 align="center">
   <a href="https://dpgait.github.io/", target="_blank">[🌐Website]</a> /
   <a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3755685", target="_blank">[📜Paper]</a> /
